@@ -10,8 +10,20 @@ Chenhui Zhang - chz286@pitt.edu
 City of Pittsburgh Courts and Rinks \
 https://data.wprdc.org/dataset/city-of-pittsburgh-courts
 
-Dataset 2 Name \
-Dataset link 
+**City of Pittsburgh Playground Equipment**  
+https://data.wprdc.org/dataset/playground-equipment
 
 Dataset 3 Name \
 Dataset link
+
+### Individual Notebooks
+
+- Chenhui Zhang - `CMPINF11_Playfulness (1).ipynb`
+- Cole Reynolds - `CourtsAndRinks.ipynb`
+- Lane Ladner - `BestNeighborhoodRankingByParks.ipynb`
+
+### Combined Notebook
+
+`CombinedPresentation (2) (1).ipynb`
+
+This notebook combines our three metrics to calculate an overall score for each neighborhood and determine the best neighborhood in Pittsburgh.
