@@ -10,12 +10,11 @@ Chenhui Zhang - chz286@pitt.edu
 City of Pittsburgh Courts and Rinks \
 https://data.wprdc.org/dataset/city-of-pittsburgh-courts
 
-**City of Pittsburgh Playground Equipment**  
+City of Pittsburgh Playground Equipment \
 https://data.wprdc.org/dataset/playground-equipment
 
-Dataset 3 Name \
-Dataset link
-
+City of Pittsburgh Parks \
+https://pittsburghparks.org/our-work/restoring-pittsburgh-parks
 ### Individual Notebooks
 
 - Chenhui Zhang - `CMPINF11_Playfulness (1).ipynb`
